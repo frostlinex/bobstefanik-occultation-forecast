@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-26T05:20:59.008679+00:00",
+  "url": "https://gea.esac.esa.int/tap-server/tap/async",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT transit_id,observation_id,epoch,ra,dec,ra_error_random,dec_error_random,ra_dec_correlation_random,ra_error_systematic,dec_error_systematic,ra_dec_correlation_systematic,x_gaia,y_gaia,z_gaia,x_gaia_geocentric,y_gaia_geocentric,z_gaia_geocentric,position_angle_scan FROM gaiadr4.sso_observation WHERE source_id=-4284911806 ORDER BY epoch",
+    "PHASE": "RUN"
+  },
+  "response_url": "https://gea.esac.esa.int/tap-server/tap/async/1f7ec1fa-00ec-11f2-97d3-bc97e148b76b-O/results/result"
+}

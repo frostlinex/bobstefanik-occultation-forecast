@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<!-- HTML document creating user interface for the main occultation page  -->
+
+<html>
+	<head>
+	  <meta charset="UTF-8">
+	  <title>(5549) Bobstefanik (2026-12-27)</title>
+	  <!-- include Aladin Lite CSS file in the head section of your page -->
+	  <link rel="stylesheet" href="https://aladin.u-strasbg.fr/AladinLite/api/v2/latest/aladin.min.css" />
+	  <!-- you can skip the following line if your page already integrates the jQuery library -->
+	  <script src='js/jquery-1.9.1.min.js' charset='utf-8'></script>
+	  <link rel='stylesheet' type='text/css' href='../../css/style.css' />
+	  <link rel="shortcut icon" href="../../img/GAIAMOONS_logo.png">
+	  <!-- Full screen (1) -->
+	  <link rel="stylesheet" href="https://unpkg.com/leaflet-fullscreen@1.0.2/dist/leaflet.fullscreen.css" />
+	  
+
+	<!-- 
+		<script src="https://unpkg.com/leaflet@1.4.0/dist/leaflet.js" integrity="sha512-QVftwZFqvtRNi0ZyCtsznlKSWOStnDORoefr1enyq5mVL4tmKB3S/EnC3rRJcxCPavG10IcrVGSmPh6Qw5lwrg==" crossorigin=""></script>
+		<link rel="stylesheet" href="https://unpkg.com/leaflet@1.4.0/dist/leaflet.css" integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA==" crossorigin=""/>
+	 -->
+	<!-- 
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI=" crossorigin="" />
+	<script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js" integrity="sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM=" crossorigin=""></script>
+	 -->
+		<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI=" crossorigin=""/>
+		<script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js" integrity="sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM=" crossorigin=""></script>
+	<!-- 
+		<script src="https://unpkg.com/leaflet@1.4.0/dist/leaflet.js" integrity="sha512-QVftwZFqvtRNi0ZyCtsznlKSWOStnDORoefr1enyq5mVL4tmKB3S/EnC3rRJcxCPavG10IcrVGSmPh6Qw5lwrg==" crossorigin=""></script>
+		<link rel="stylesheet" href="https://unpkg.com/leaflet@1.4.0/dist/leaflet.css" integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA==" crossorigin=""/>
+	 -->
+		<!-- Full screen (2) -->
+	 <script src="https://unpkg.com/leaflet-fullscreen@1.0.2/dist/Leaflet.fullscreen.min.js"></script>
+		<script src='js/plotly-2.20.0.min.js'></script>
+		<script src='js/d3.min.js'></script>
+		<style>
+			.center-text {
+				text-align: center;
+			}
+		</style>
+	<!-- Latex part -->
+		<!-- <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script> -->
+		<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+	</head>
+	<body>
+		 
+		<div id="page">
+			<div id="content">
+				<a name="top"></a>
+				<h1>Occultation by 
+					(5549) Bobstefanik, 
+					2026-12-27</h1>
+				<p class="center-text">To return to the main page, click <a href="/">here</a></p>
+				<div id='menu2'>
+					<ul>
+						<li><a href='#om'>Map</a></li>
+						<li><a href='#oc'>Circumstances</a></li>
+						<li><a href='#so'>Star & Object</a></li>
+						<li><a href='#sm'>Sky Map</a></li>
+						<li><a href='#gm'>Interactive Map</a></li>
+					</ul>
+				</div>
+				<a name="top"></a>
+								<a name="om"></a>
+				<br>
+				<h2 style="text-align: center;">Occultation map</h2>
+				<p style='text-align:center;'><img style='width: 720px;' src='data/predictions/2026/Bobstefanik/2026-12-27_06h30m18s_Bobstefanik_GaiaDR3pmGaiaDR3_JPL65.png' alt='prediction map' ></p>
+				<div style="text-align:center; font-size : 80%;"><sup>(*)</sup> The blue dots are separated by a one-minute interval and the big blue dot corresponds to the nominal occultation time (which is the geocentric closest approach).</div>
+				<hr>
+				<a name="oc"></a>
+				<div class='top'><a href="#top">top</a></div>
+				<h2>Occultation circumstances</h2>
+				<table style="text-align: center; width: 720px; ">
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Occultation event id</b> </td>
+						<td> 121716 </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="Reference date of occultation where the object is closest to the Earth, for more precise timing please refer to the interactive map">Date at closest approach</abbr></b></td>
+						<td> Sun. 27 Dec. 2026 06:30:18 </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="Right ascension and declination with assumed proper motion in ICRF/J2000">Star position (ICRF)</abbr></b> </td>
+						<td> 12 16 37.5639     +05 42 07.486   </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="Geocentric closest approach (arcsec)">C/A</abbr></b></td>
+						<td> 2.737 arcsec  </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="Planet position angle wrt to star at C/A (deg)">P/A</abbr></b> </td>
+						<td> 29.80 &deg; </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="velocity in plane of sky (positive= prograde, negative= retrograde)">velocity </abbr></b> </td>
+						<td> 16.16 km/s </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Geocentric distance &Delta; </b> </td>
+						<td> 2.0906 au </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Star G magnitude</b> </td>
+						<td> 10.8    </td>
+					</tr>
+					
+					<tr style='background-color: #ffe0de;'>
+					<td><b>Magnitude drop</b> </td>
+													<td> 7.0 </td>
+											</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Max occultation duration (main body) </b> </td>
+						<td> 0.4 sec</td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Moon distance to the object </b> </td>
+						<td> 41.8&deg;</td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Fraction of illuminated Moon </b> </td>
+						<td>  85.4  %  </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Solar elongation</b> </td>
+						<td> 93.6&deg; </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Prediction source</b> </td>
+						<td> JPL65 </td>
+					</tr>
+				</table>
+
+				<hr>
+
+				<a name="so"></a>
+				<div class='top'><a href="#top">top</a></div>
+				<h2>Star & Object data</h2>
+				<h3>Occulted star informations </h3>
+				<table style="text-align: center; font-size: 75%; width: 720px; ">
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Star source ID </b> </td>
+						<td> 3894474175608117376  </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Stellar catalogue</b> </td>
+						<td> GaiaDR3  </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Star astrometric position in catalogue (ICRF)</b> </td>
+						<td> 12 16 37.5980     +05 42 06.430   </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Star astrometric position with proper motion (ICRF)</b> </td>
+						<td> 12 16 37.5639     +05 42 07.486   </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Star apparent position  (date)</b> </td>
+						<td> 12 18 00.9931     +05 33 00.621   </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Proper motion</b> </td>
+						<td> &mu;RA* =  (-47.1 &plusmn; 0.0)mas/yr;   &mu;DEC =  (96.4 &plusmn; 0.0) mas/yr   </td>					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Source of proper motion</b> </td>
+						<td>GaiaDR3</td>					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Uncertainty in the star position</b> </td>
+						<td> RA* =  0.2 mas;   DEC=     0.2 mas   </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="Visible Gaia magnitude corrected from velocity (Source: Gaia DR1)">G mag*</abbr></b> </td>
+						<td> 10.6  </td>
+					</tr>
+					
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="Infrared J magnitude corrected from velocity (Source: 2MASS)">J mag*</abbr></b></td>												<td> 10.0 </td>
+											</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="Infrared H magnitude corrected from velocity (Source: 2MASS)">H mag*</abbr></b></td>
+						<td>-</td>					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>RP magnitude (source: GaiaDR3)</b> </td>
+													<td> 10.3 </td>
+											</tr>
+
+					<tr style='background-color: #ffe0de;'>
+						<td><b>BP magnitude (source: GaiaDR3)</b> </td>
+												<td> 11.3 </td>
+											</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>J magnitude (source: 2MASS)</b> </td>
+						<td>-</td>					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>H magnitude (source: 2MASS)</b> </td>
+						<td>-</td>					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>K magnitude (source: 2MASS)</b> </td>
+						<td>-</td>					</tr>
+					
+					<tr style='background-color: #ffe0de;'> <td> <b>RUWE</b> (source: Gaia) </td> <td>0.95</td></tr>
+					
+				</table>
+				<h3>Main Object informations (primary) </h3>
+				<table style="text-align: center; font-size: 75%; width: 720px; " >
+					<tr style='background-color: #ffe0de;'>
+						<td><b>(ID) Object</b></td>
+							<td> (5549) Bobstefanik 
+							</td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Primary diameter</b></td>
+						<td> 6.6 km</td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Uncertainty in primary diameter</b></td>
+						<td> 0.03 km</td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Apparent primary diameter</b></td>
+						<td> 4.3 mas </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Semi-major Axis</b></td>
+						<td> 2.59 au </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Object astrometric position (ICRF)</b> </td>
+						<td> 12 16 37.6550     +05 42 09.862    </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Object apparent position (date)</b> </td>
+						<td> 12 18 01.0842     +05 33 02.996    </td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b>Apparent magnitude</b> </td>
+													<td> 17.8 </td>
+											</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="The asteroid candidate may be part of the database created by the GAIAMOONS team or be a known binary. In this case, the source is shared.">Source</abbr></b> </td>
+						<td>
+							Gaiamoons						</td>
+
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="For a given asteroid system, the associated satellite may already have been discovered yet or not. Therefore it can be suspected, or known">Binarity nature</abbr></b></td>
+						<td>Suspected binary						</td>
+					</tr>
+					<tr style='background-color: #ffe0de;'>
+						<td><b><abbr title="The lower this index is (from 0 to 4), the more confident  we estimate the binary nature. This depends from the compatibility between the different windows observed by GAIA.
+0 - N windows > 1, and compatible periods (identical or close)
+1 - N windows > 1, but only one accepted, or the periods are not consistent
+2 - N window = 1, single observation window from GAIA
+3 - Known binaries
+4 - Other candidates">Priority index</abbr></b></td>
+					 	<td> 2 </td>
+						
+					</tr>
+				</table>
+
+									
+					<h3>Binary system estimated informations (satellite)</h3>
+
+											<div style="margin:1px auto; text-align:center; font-size:90%; background-color: #fdeae9; width:720px;">
+							<label for="windowSelect"><b>Select Window<sup>(1)</sup>:</b></label>
+							<select id="windowSelect" style="font-size:90%; padding:2px; border:1px solid #ccc; border-radius:4px;">
+																	<option value="0">Window #1</option>
+															</select>
+						</div>
+					
+					<table style="text-align: center; font-size: 75%; width: 720px;">
+						<tr style='background-color: #ffe0de;'><td><b><abbr title="Mean estimated separation derived from the first interval of mass ratio. Values above 100 radius are not displayed in the interactive map.">Estimated separation 1</abbr></b></td><td class='window-col col-0' style=''>40.87 km</td></tr><tr style='background-color: #ffe0de;'><td><b>Uncertainty in separation 1</b></td><td class='window-col col-0' style=''>26.83 km</td></tr><tr style='background-color: #ffe0de;'><td><b><abbr title="Mean estimated separation derived from the second interval of mass ratio. Values above 100 radius are not displayed in the interactive map.">Estimated separation 2</abbr></b></td><td class='window-col col-0' style=''>3620.26 km</td></tr><tr style='background-color: #ffe0de;'><td><b>Uncertainty in separation 2</b></td><td class='window-col col-0' style=''>3607.48 km</td></tr><tr style='background-color: #ffe0de;'><td><b><abbr title="The size of the satellite is estimated from the mass ratio intervals. Equations gives two different mass ratio intervals leading to two different diameter intervals.">Diameter (sol° 1)</abbr></b></td><td class='window-col col-0' style=''>0.91 km</td></tr><tr style='background-color: #ffe0de;'><td><b>Uncertainty in diameter (sol° 1)</b></td><td class='window-col col-0' style=''>0.00 km</td></tr><tr style='background-color: #ffe0de;'><td><b>Max occultation duration (sol° 1)</b></td><td class='window-col col-0' style=''>0.06 s</td></tr><tr style='background-color: #ffe0de;'><td><b><abbr title="The size of the satellite is estimated from the mass ratio intervals. Equations gives two different mass ratio intervals leading to two different diameter intervals.">Diameter (sol° 2)</abbr></b></td><td class='window-col col-0' style=''>6.31 km</td></tr><tr style='background-color: #ffe0de;'><td><b>Uncertainty in diameter (sol° 2)</b></td><td class='window-col col-0' style=''>0.25 km</td></tr><tr style='background-color: #ffe0de;'><td><b>Max occultation duration (sol° 2)</b></td><td class='window-col col-0' style=''>0.39 s</td></tr><tr style='background-color: #ffe0de;'><td><b><abbr title="Estimated period of oscillation of the satellite around the primary. Derived from GAIA observation windows">Wobble Period</abbr></b></td><td class='window-col col-0' style=''>27.48 h</td></tr><tr style='background-color: #ffe0de;'><td><b>Uncertainty in wobble period</b></td><td class='window-col col-0' style=''>0.79 h</td></tr><tr style='background-color: #ffe0de;'><td><b>SNR</b></td><td class='window-col col-0' style=''>1.6</td></tr>					</table>
+
+					<td style="text-align: center;font-size:75%;"> 
+						<sup>(1)</sup>Due to GAIA’s 6-hour rotation and its two telescopes, each asteroid is observed <b>discontinuously</b>. 
+						Combining all sparse observations allows multiple possible solutions for the same object that we call window.
+					</td>
+
+					<script>
+					document.getElementById("windowSelect")?.addEventListener("change", function() {
+						const selected = this.value;
+						document.querySelectorAll(".window-col").forEach(td => td.style.display = "none");
+						document.querySelectorAll(".col-" + selected).forEach(td => td.style.display = "");
+					});
+
+					// let selected_window = 0; // valeur par défaut
+
+					// const windowSelect = document.getElementById("windowSelect");
+
+					// windowSelect?.addEventListener("change", function() {
+					// 	selected_window = parseInt(this.value);
+
+					// 	document.querySelectorAll(".window-col").forEach(td => td.style.display = "none");
+					// 	document.querySelectorAll(".col-" + selected_window).forEach(td => td.style.display = "");
+
+					// 	if (typeof updateMapWindow === "function") {
+					// 		updateMapWindow(selected_window);
+					// 	}
+					// });
+
+					// if (typeof updateMapWindow === "function") {
+					// 	updateMapWindow(selected_window);
+					// }
+
+					</script>
+
+								
+
+
+				
+
+				<hr>
+				<a name="sm"></a>
+				<div class='top'><a href="#top">top</a></div>
+				<h2>Sky map (Aladin)</h2>
+				<!-- insert this snippet where you want Aladin Lite viewer to appear and after the loading of jQuery -->
+				<div id="aladin-lite-div" style="width:1020px;height:480px; margin: auto;"></div>
+				<script src="https://aladin.u-strasbg.fr/AladinLite/api/v2/latest/aladin.min.js" charset="utf-8"></script>
+
+								<script>
+					var aladin = A.aladin("#aladin-lite-div", {
+						survey: "P/PanSTARRS/DR1/color/z/zg/g",
+						fov: 0.2,
+						target: "184.15651626449 5.702079417454"
+						});
+				</script>
+				<div style='text-align: center;'><a href="https://aladin.u-strasbg.fr/AladinLite/?target=184.15651626449 5.702079417454&amp;fov=0.4&amp;survey=null" target='_blank'>link to sky-map</a> <br>For declination above -25 &deg;, Pan-STARRS survey is displayed by default whereas below -25 &deg;, DSS is displayed.</div>
+
+				<script type="application/javascript">
+					var objname = "Bobstefanik";
+					var objnumb = "5549";
+					var x0 = 0.323334911826;
+					var y0 = 0.564609088242;
+					var xp = 189.950209983971;
+					var yp = -108.733181383758;
+					var lon0 = -8.83587028493;
+					var lat0 = 5.550172531272;
+					var radius1 = 3.2965;
+					var radius2 = 0;
+					var tmin = -4.997060000896;
+					var tmax = 4.995657205582;
+					var RAs = 184.504137961442;
+					var DEs = 5.550172531272;
+					var lst = 193.340008246372;
+					var sx = 0.917910654115;
+					var sy = -0.391899726353;
+					var sz = -0.062085711285;
+					var mx = -0.303399906884;
+					var my = 0.015806007002;
+					var mz = 0.952732211403;
+					var sigd = 999.999;
+					var dateocc = "2026-12-27_06:30:18";
+					var dateocc2 = "2026-12-27 06:30:18";
+					var datekmz = "20261227";
+					var ephem = "JPL65";
+					var meanSeparations1 = ["40.867"];
+					var stdSeparations1 = ["26.828"];
+					var meanSeparations2 = ["3620.261"];
+					var stdSeparations2 = ["3607.482"];
+					var maxDistances = [67.695];
+					var meanDiamSat1 = ["0.912"];
+					var stdDiamSat1 = ["0.004"];
+					var meanDiamSat2 = ["6.305"];
+					var stdDiamSat2 = ["0.254"];
+					var sma = ["2.594"];
+					var Diam = ["6.593"];
+					var stdDiam = ["0.027"];
+					var predSource = "JPL65";
+					var observation_recording_time = [4.1897746010867785];
+					var flag_sat = 0;
+					var diamSat = 0;
+					var stdDiamSat = 0;
+					var dxS = 0;
+					var ddxS = 0;
+					var dyS = 0;
+					var ddyS = 0;
+					var dxPr = 0;
+					var ddxPr = 0;
+					var dyPr = 0;
+					var ddyPr = 0;
+					var dist_sat = "40.867";
+					var stdDist_sat = "26.828";
+					var flag_approx = 1;
+					var source = "*S";
+					var binarity_nature = "S";
+					var url = "";
+					var meanWobblePeriod = ["27.484"];
+					var stdWobblePeriod = ["0.790"];
+					var priorityIndex = 2;
+					var elongM = 41.809974123167;
+					var phaseM = 85.38102019624561;
+					var HillR = 4.073995068771512;
+
+				</script>
+
+				<hr>
+				<a name="gm"></a>
+				<div class='top'><a href="#top">top</a></div>
+				<h2>Interactive Map</h2>
+				<div id="mapid" style="width: 1020px; height: 480px; margin-bottom: 20px; margin: auto;"></div>
+				<script type="text/javascript" src="js/function.js"></script>
+				<script type="text/javascript" src="js/opmap.js"></script>
+
+
+				<script type="text/javascript" src="js/kmzgene.js"></script>
+
+
+				<div style="text-align: center; padding: 10px;"><a href="javascript:void(0)" id="dlbtn"><button class="button">download kmz file</button></a>
+				</div>
+
+				<div id="info">
+					<b>Observation advice</b>
+					<br>
+					To be able to observe the asteroid satellite, we recommend, if the satellite is in the path of the primary body, that you start recording your observations preferentially around <b>1min </b>  beforehand.
+					<br>
+					<br>
+					<b>Interactive map legend</b>
+					<ul>
+					<li> <b>Large blue lines</b> : Primary body's limits of the nominal prediction.</li>
+					<li> <b>Large dotted blue line</b> : Centrality of the nominal prediction, which is the center of mass of the system. </li>
+					<li> <b>Large red lines</b> : Area where the satellite can be at the time of occultation, which is the largest acceptable estimated separation limit. <br>
+					<li> <b>White area</b> : Represents the daylight part on Earth and the blue area represents the region on Earth where the object is not visible. <br>
+					<li> <b>Shadow at nominal time</b> is displayed, the brighter part represents the uncertainty in the body's radius. </li>
+					<li> <b>Sun symbol</b> indicates the place where the Sun is at the zenith at the nominal time. </li>
+					<li> <b>Star symbol</b> indicates the place where the occulted star is at the zenith at the nominal time. </li>
+					<li> <b>Grey zone</b> : Night area withour occultation. </li>
+					</ul>
+					<br>
+					<b>By clicking on one place, you will have an infobox with : </b>
+					<ul>
+						<li><b>Coordinates</b>: Longitude and latitude;</li>
+						<li><b>&rho; and &Delta;d</b>: Impact parameter (i.e. projected distance to the central line) and &sigma; distance; &Delta;d is (&rho;-r)/&sigma;<sub>d</sub> where r is the object radius and &sigma;<sub>d</sub> is the uncertainty in distance;</li>
+						<li><b>Mid time</b>: Mid time of the occultation at the selected place</li>
+						<li><b>Expected duration (main body)</b>: Expected duration of the occultation of the main body at the selected place</li>
+						<li><b>Max expected duration (satellite)</b>: Expected maximum duration of the occultation of the satellite at the selected place, the two values corresponds to the two possibles solutions for the satellite diameter</li>
+						<li><b>Object elevation</b>: Object's elevation above the horizon at the selected place at the mid time</li>
+						<li><b>Airmass</b>: Amount of Earth's atmosphere that starlight passes through to reach a telescope</li>
+						<li><b>Sun and Moon elevation</b>: Sun's and Moon's elevation above the horizon at the selected place at the mid time</li>
+						<li><b>Moon elongation</b>: Angular distance of the Moon from the occulted star at the mid time</li>
+						<li><b>Moon phase</b>: Percentage of the Moon's surface illuminated at the mid time</li>
+					</ul>
+					Once the place selected, the shadow at mid-time of the occultation for the location is displayed. The chord for your location appears in as a green dotted line. Sun and star symbols as well as the night area and area where the star is not visible are ajusted at the mid-time of your location. 
+				</div>
+				<br>
+
+
+				<h2>Previous updates</h2><ul><li><a href='occ.php?p=106021' target='_blank'>2025-Sep-25 17:58</a> : JPL57, GaiaDR3, GaiaDR3</li></ul>			</div>
+		</div>
+		<div id=footer>
+			Last update: 2026-08-07 &bullet; <a href="/">GAIAMOONS project</a>
+		</div>
+	</body>
+</html>

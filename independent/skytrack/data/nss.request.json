@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-26T05:16:30.154146+00:00",
+  "url": "https://gea.esac.esa.int/tap-server/tap/async",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT source_id,non_single_star FROM gaiadr4.all_source_flags WHERE source_id=3894474175608117376",
+    "PHASE": "RUN"
+  },
+  "response_url": "https://gea.esac.esa.int/tap-server/tap/async/8050e14d-00eb-11f2-97d3-bc97e148b76b-O/results/result"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "source_name": "de440s.bsp",
+    "source_SHA256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+    "output": "de440s_excerpt.bsp",
+    "TDB_JD_range": [
+      2456600.5,
+      2461450.5
+    ],
+    "max_abs_component_change_km": 0.0
+  },
+  {
+    "source_name": "inpop19a.bsp",
+    "source_SHA256": "01f095b148ef1e5aad6f95213c188ca5b0d8a58901d19a95b0c11082b1d3a0c6",
+    "output": "inpop19a_excerpt.bsp",
+    "TDB_JD_range": [
+      2456600.5,
+      2461450.5
+    ],
+    "max_abs_component_change_km": 0.0
+  }
+]

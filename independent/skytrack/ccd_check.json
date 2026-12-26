@@ -1,0 +1,194 @@
+{
+  "gaia": {
+    "model": "gaia",
+    "planet_ephemeris": "inpop",
+    "ccd_count": 531,
+    "transits": 74,
+    "earth_reconstruction_km_median": 5.173416782114894e-07,
+    "earth_reconstruction_unscaled_km_median": 2.3456776766924206,
+    "along_scan_median_mas": 0.030044722083588847,
+    "along_scan_rms_mas": 1.0928818064921841,
+    "base_cross_along_km": [
+      0.016747444904181508,
+      -0.8235160534531046
+    ],
+    "diagonal": {
+      "correction_cross_along_km": [
+        0.005615126707855876,
+        -0.004678440910796344
+      ],
+      "formal_sigma_cross_along_km": [
+        0.1760943622503785,
+        0.7316052954765397
+      ],
+      "jackknife_sigma_cross_along_km": [
+        0.8269574080967745,
+        3.5349809562888503
+      ],
+      "delete_one_max_change_km": [
+        0.6566106559192553,
+        2.9239750752661378
+      ],
+      "chi2_before": 795.4916276058592,
+      "chi2_after": 795.4816509999808,
+      "nominal_degrees_of_freedom": 1056,
+      "result_cross_along_km": [
+        0.022362571612037384,
+        -0.828194494363901
+      ]
+    },
+    "common": {
+      "correction_cross_along_km": [
+        0.0007125731177749055,
+        0.04526495242049429
+      ],
+      "formal_sigma_cross_along_km": [
+        0.17951245947147937,
+        0.7450842730762648
+      ],
+      "jackknife_sigma_cross_along_km": [
+        0.8205189470037396,
+        3.52165222574967
+      ],
+      "delete_one_max_change_km": [
+        0.6527184110942784,
+        2.9065059707001724
+      ],
+      "chi2_before": 788.7031582133775,
+      "chi2_after": 788.6813587985272,
+      "nominal_degrees_of_freedom": 1056,
+      "result_cross_along_km": [
+        0.017460018021956413,
+        -0.7782511010326103
+      ]
+    }
+  },
+  "byname": {
+    "model": "byname",
+    "planet_ephemeris": "inpop",
+    "ccd_count": 531,
+    "transits": 74,
+    "earth_reconstruction_km_median": 5.173416782114894e-07,
+    "earth_reconstruction_unscaled_km_median": 2.3456776766924206,
+    "along_scan_median_mas": 0.028916437377356274,
+    "along_scan_rms_mas": 1.0932128106015506,
+    "base_cross_along_km": [
+      0.3142474013722365,
+      -2.386986695773441
+    ],
+    "diagonal": {
+      "correction_cross_along_km": [
+        -0.04017243291816794,
+        0.17798120604058265
+      ],
+      "formal_sigma_cross_along_km": [
+        0.1760943621172684,
+        0.731605295071629
+      ],
+      "jackknife_sigma_cross_along_km": [
+        0.8243334491561329,
+        3.5198093100443173
+      ],
+      "delete_one_max_change_km": [
+        0.6527013625509048,
+        2.9065663810313023
+      ],
+      "chi2_before": 795.3740348512104,
+      "chi2_after": 795.2657053504281,
+      "nominal_degrees_of_freedom": 1056,
+      "result_cross_along_km": [
+        0.27407496845406853,
+        -2.209005489732858
+      ]
+    },
+    "common": {
+      "correction_cross_along_km": [
+        -0.0448736374219052,
+        0.227674613808612
+      ],
+      "formal_sigma_cross_along_km": [
+        0.17951245933559973,
+        0.7450842726618098
+      ],
+      "jackknife_sigma_cross_along_km": [
+        0.8178918393424185,
+        3.506506481736571
+      ],
+      "delete_one_max_change_km": [
+        0.6488182897988732,
+        2.8891389327425236
+      ],
+      "chi2_before": 788.6176242465086,
+      "chi2_after": 788.4684029771084,
+      "nominal_degrees_of_freedom": 1056,
+      "result_cross_along_km": [
+        0.2693737639503313,
+        -2.159312081964829
+      ]
+    }
+  },
+  "jpl16": {
+    "model": "jpl16",
+    "planet_ephemeris": "inpop",
+    "ccd_count": 531,
+    "transits": 74,
+    "earth_reconstruction_km_median": 5.173416782114894e-07,
+    "earth_reconstruction_unscaled_km_median": 2.3456776766924206,
+    "along_scan_median_mas": 0.012196982485525254,
+    "along_scan_rms_mas": 1.0938169783639582,
+    "base_cross_along_km": [
+      0.08445597747143685,
+      -1.6491549101072893
+    ],
+    "diagonal": {
+      "correction_cross_along_km": [
+        -0.022522489989865,
+        0.15209728314000995
+      ],
+      "formal_sigma_cross_along_km": [
+        0.17609436280239815,
+        0.7316053000305502
+      ],
+      "jackknife_sigma_cross_along_km": [
+        0.8225614877827541,
+        3.5180190834244596
+      ],
+      "delete_one_max_change_km": [
+        0.6521587072813302,
+        2.90414987149043
+      ],
+      "chi2_before": 795.9450773561492,
+      "chi2_after": 795.0670523732937,
+      "nominal_degrees_of_freedom": 1056,
+      "result_cross_along_km": [
+        0.06193348748157185,
+        -1.4970576269672793
+      ]
+    },
+    "common": {
+      "correction_cross_along_km": [
+        -0.02736463272680495,
+        0.20173607823500764
+      ],
+      "formal_sigma_cross_along_km": [
+        0.17951246002592,
+        0.7450842776807771
+      ],
+      "jackknife_sigma_cross_along_km": [
+        0.8161893008121226,
+        3.5049728753826552
+      ],
+      "delete_one_max_change_km": [
+        0.6483130383967903,
+        2.8868890931586044
+      ],
+      "chi2_before": 789.2473028621935,
+      "chi2_after": 788.2907162807853,
+      "nominal_degrees_of_freedom": 1056,
+      "result_cross_along_km": [
+        0.0570913447446319,
+        -1.4474188318722816
+      ]
+    }
+  }
+}

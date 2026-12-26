@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-26T05:16:13.076202+00:00",
+  "url": "https://gea.esac.esa.int/tap-server/tap/async",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT a.source_id,a.ra,a.dec,a.parallax,a.pmra,a.pmdec,\n    b.ra AS ra4,b.dec AS dec4,b.parallax AS parallax4,b.pmra AS pmra4,b.pmdec AS pmdec4,\n    b.phot_g_mean_mag AS gstar,b.bp_rp AS colour\n    FROM gaiadr3.gaia_source AS a JOIN gaiadr4.gaia_source AS b ON a.source_id=b.source_id\n    WHERE 1=CONTAINS(POINT('ICRS',a.ra,a.dec),CIRCLE('ICRS',184.156655,5.701786,6.0))\n    AND a.ruwe<1.2 AND b.ruwe<1.2 AND a.phot_g_mean_mag BETWEEN 9.5 AND 12\n    AND abs(a.phot_g_mean_mag-b.phot_g_mean_mag)<0.1 AND a.parallax>0 AND b.parallax>0",
+    "PHASE": "RUN"
+  },
+  "response_url": "https://gea.esac.esa.int/tap-server/tap/async/528ba410-00eb-11f2-97d3-bc97e148b76b-O/results/result"
+}

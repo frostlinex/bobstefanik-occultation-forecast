@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-26T05:17:50.707366+00:00",
+  "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+  "params": {
+    "format": "json",
+    "OBJ_DATA": "NO",
+    "MAKE_EPHEM": "YES",
+    "CSV_FORMAT": "YES",
+    "COMMAND": "'5549;'",
+    "EPHEM_TYPE": "'OBSERVER'",
+    "CENTER": "'coord@399'",
+    "COORD_TYPE": "'GEODETIC'",
+    "SITE_COORD": "'2.375380819,48.481383211,0.0'",
+    "START_TIME": "'2026-12-27 06:28:47'",
+    "STOP_TIME": "'2026-12-27 06:28:49'",
+    "STEP_SIZE": "'2'",
+    "QUANTITIES": "'1,2,20'",
+    "TIME_DIGITS": "'FRACSEC'",
+    "ANG_FORMAT": "'DEG'",
+    "EXTRA_PREC": "'YES'"
+  },
+  "response_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=NO&MAKE_EPHEM=YES&CSV_FORMAT=YES&COMMAND=%275549%3B%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27coord%40399%27&COORD_TYPE=%27GEODETIC%27&SITE_COORD=%272.375380819%2C48.481383211%2C0.0%27&START_TIME=%272026-12-27+06%3A28%3A47%27&STOP_TIME=%272026-12-27+06%3A28%3A49%27&STEP_SIZE=%272%27&QUANTITIES=%271%2C2%2C20%27&TIME_DIGITS=%27FRACSEC%27&ANG_FORMAT=%27DEG%27&EXTRA_PREC=%27YES%27",
+  "stored": "target header up to Initial IAU76 or start of data, and ephemeris rows"
+}

@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-26T05:16:26.623414+00:00",
+  "url": "https://gea.esac.esa.int/tap-server/tap/async",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT source_id,ruwe,astrometric_gof_al,astrometric_excess_noise,astrometric_matched_transits,visibility_periods_used,astrometric_sigma5d_max,rv_used_in_astrometry\n    FROM gaiadr4.gaia_source WHERE source_id=3894474175608117376",
+    "PHASE": "RUN"
+  },
+  "response_url": "https://gea.esac.esa.int/tap-server/tap/async/7ce469ff-00eb-11f2-97d3-bc97e148b76b-O/results/result"
+}

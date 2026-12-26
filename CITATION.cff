@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pre-Event Occultation Forecasts for Candidate Binary Asteroid (5549) Bobstefanik (27 December 2026 & 2027 Corridor)"
+message: "If you use these pre-event forecasts, station tools, or sky-track calculations, please cite this archive as below."
+type: dataset
+authors:
+  - given-names: Luqman
+    family-names: Osman
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/frostlinex/bobstefanik-occultation-forecast"
+keywords:
+  - stellar occultation
+  - binary asteroid
+  - "(5549) Bobstefanik"
+  - Gaia DR4
+  - GaiaMoons
+  - astrometry
